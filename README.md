@@ -1,4 +1,3 @@
-# Web de Vorma Construct
+# Plantilla de web de reformas (marca inventada: Reformas Modelo)
 
-Recorrido en vídeo por una reforma. Los cuatro clips están en `video/` (o, mientras no se suban, en la dirección donde los generó Higgsfield).
-Para cambiar textos o teléfono: `index.html`.
+Copia exacta de la web, con logo inventado y datos de ejemplo (Nombre Apellido, info@tudominio.es, Calle Ejemplo 1, tudominio.es). Para usarla con otra empresa: cambiar esos datos y el logo de img/. Los vídeos y las fotos son los mismos.
