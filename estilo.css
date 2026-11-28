@@ -11,7 +11,7 @@ a{color:inherit}
 img{max-width:100%}
 .cab{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:20px;justify-content:space-between;
  padding:10px 22px;background:rgba(15,17,19,.92);backdrop-filter:blur(8px);color:#fff}
-.cab .marca img{height:62px;width:auto;display:block}
+.cab .marca img{height:70px;width:auto;display:block}
 .cab .menu{display:flex;gap:18px;font-size:15px}
 .cab .menu a{text-decoration:none;color:#f1ede3;white-space:nowrap}
 .cab .menu a:hover{color:var(--oro2)}
